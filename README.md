@@ -9,19 +9,19 @@
 
 - Use bracket notation when the property name is stored in a variable, and/or it has spaces or other special characters.
 
-- **Special Character Example** 
-        ```bash
-        const user = {
-        "first name": "Ashley",
-        age: 39
-        };
+- **Special Character Example**
+    ```javascript
+    const user = {
+    "first name": "Ashley",
+    age: 39
+    };
 
-        -This won't work:
-        console.log(user.first name); // Syntax error!
+    // This won't work:
+    console.log(user.first name); // Syntax error!
 
-        -Use bracket notation:
-        console.log(user["first name"]); // Ashley
-        ```
+    // Use bracket notation:
+    console.log(user["first name"]); // Ashley
+    ```
 
 3. **What does the `this` keyword reference when used inside a method of an object in JavaScript? Provide an example.**
 
